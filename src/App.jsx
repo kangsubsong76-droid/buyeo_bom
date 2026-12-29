@@ -162,7 +162,7 @@ const App = () => {
       items: [
         '도시 생활을 정리하고 충남 부여군 임천면 1,800평 언덕에 터를 잡음',
         '대지의 자연 경사와 물길을 살피며 손으로 직접 농원 마스터플랜(Zone 1~4 구획, 수로 및 우물 설계) 작성',
-        '3무(無경운·無화학비료·자연멀칭) 자연농·퍼머컬처 텃밭 기반 개간 시작'
+        '3무농법(No 제초제·No 화학비료·No 농약)과 퍼머컬처(자연 순환 기반 생태 설계) 지향 텃밭 조성'
       ]
     },
     {
@@ -349,22 +349,37 @@ const App = () => {
     ? archiveItems
     : archiveItems.filter(item => item.cat === activeArchiveCategory);
 
-  // Curiosity FAQ / Personal stories
+  // Curiosity FAQ / Personal stories (일정 · 숙소 · 농원 사진 · 3무농법/퍼머컬처 안내 포함)
   const personalNotes = [
+    {
+      q: '1박 2일 프로그램은 어떤 일정으로 진행되나요?',
+      a: '첫날 오후 집결 후 원목 손작업 알아차림(목공), 숲밭·만다라 정원 침묵 보행, 텃밭 채소 제철 밥상, 저녁 벽난로 야생차 차담으로 하루를 비웁니다. 둘째 날은 새벽 아사나·호흡과 야생차로 시작해 아침 음식 명상, 계절별 자연농·동물(단추·토끼·닭) 교감, 1:1 체질·생활 차담 후 정오경 마무리합니다.',
+      tag: '간략 일정'
+    },
+    {
+      q: '숙소와 식사 환경은 어떤가요?',
+      a: '전용 화장실·주방·도어록이 갖춰진 독립 게스트룸(와이파이 가능 · 금연 · 가벼운 음주 가능)을 사용합니다. 식사는 텃밭 채소와 로컬푸드로 한식·파스타·샐러드·천연 발효빵을 정성껏 나누며 채식 조율도 가능합니다. 서울에서 버스로 약 2시간 남짓, 부여시외버스터미널(10분) 마중 및 KTX 공주역(35분) 연계가 가능합니다.',
+      tag: '숙소 · 교통'
+    },
+    {
+      q: '농원 사진과 실제 공간 모습은 어디서 볼 수 있나요?',
+      a: '이 페이지의 ‘농원 아카이브’ 섹션과 인스타그램(@bom_let.be · @simplwood)에서 집 짓던 날, 만다라 허브정원, 목공 스튜디오, 반려견 단추와 사계절 결실 사진을 보실 수 있습니다. WWOOF Korea 공식 호스트 페이지(wwoof.kr/ko/host/61076)에도 15장의 농원 사진과 생활 안내가 공개되어 있습니다.',
+      tag: '농원 사진'
+    },
+    {
+      q: '3무농법과 퍼머컬처는 어떤 뜻인가요?',
+      a: '봄농원은 No 제초제 · No 화학비료 · No 농약의 ‘3무농법’을 지킵니다. 퍼머컬처(Permaculture)는 자연의 순환 원리를 본떠 땅과 사람, 생태계가 함께 지속가능하도록 가꾸는 생태농업·생활 설계 방식입니다. 6kW 태양광, 빗물 집수, 옛 석빙고 자연 저장 등 작은 실천으로 자연과 호흡합니다.',
+      tag: '3무농법 · 퍼머컬처'
+    },
+    {
+      q: '일반 농촌 체험이나 템플스테이와 무엇이 다른가요?',
+      a: '8년 이상 요가·명상을 일상으로 수련해 온 현존명상센터 지도자 부부(2026년 부여 굿뜨레 농업대학 치유농업과 졸업 · 요가명상 지도자 자격 3급 · 동양의학/자연치유 연구)가 숲밭 걷기·목공·식사명상·차담 전 과정을 정통 사마타의 알아차림 훈련으로 연결한다는 점이 다릅니다.',
+      tag: '프로그램 특징'
+    },
     {
       q: '왜 풀을 뽑지 않고 베어서 덮어둘까요?',
       a: '자연농에서 풀은 뽑아 없애야 할 잡초가 아니라 대지를 품어주는 소중한 이불입니다. 풀을 베어 덮어주면(자연 멀칭) 한낮의 뙤약볕에도 흙의 수분이 마르지 않고, 미생물이 번식하며 스스로 비옥한 흙으로 돌아갑니다.',
       tag: '자연농의 지혜'
-    },
-    {
-      q: '부여캠퍼스에서는 어떤 명상과 쉼을 경험하나요?',
-      a: '무언가를 애써 배우고 성취하는 것이 아닌, 도시에서 쌓인 과도한 자극을 비워내고 나를 회복하는 시간입니다. 숲밭 거닐기, 맨손으로 흙 만지기, 천천히 맛을 음미하는 식사 명상, 따뜻한 차담을 통해 몸과 마음의 감각을 지금 이 순간으로 데려옵니다.',
-      tag: '일상 속 명상'
-    },
-    {
-      q: '도시의 안정적인 경력을 정리하고 왜 부여 언덕이었을까요?',
-      a: '남편은 가구 목수로서, 아내는 인사컨설팅과 자연치유를 공부하며 늘 삶의 본질을 고민했습니다. 낮은 산자락이 감싸 안은 1,800평의 평온한 언덕, 그리고 조선시대 석빙고가 남아있을 만큼 맑은 숨이 흐르는 이곳에서 비로소 "있는 그대로의 삶"을 지을 수 있었습니다.',
-      tag: '귀촌 이야기'
     }
   ];
 
@@ -925,6 +940,7 @@ const App = () => {
 
                 <p className="text-xs text-[#63705C] leading-relaxed font-light">
                   농원의 집과 작업실을 지역 목수님과 함께 직접 건축했으며, 친환경 원목 가구 제작 및 현존명상 지도자로 함께하고 있습니다.
+                  <span className="block mt-1.5 text-[#3D4F37] font-medium">· 2026년 부여 굿뜨레 농업대학 치유농업과 졸업 · 요가명상 지도자 자격 3급</span>
                 </p>
               </div>
 
@@ -1169,7 +1185,7 @@ const App = () => {
                         Natural Gardening
                       </p>
                       <p className="text-xs text-[#54604F] leading-relaxed font-light break-keep">
-                        무경운과 자연 멀칭의 살아있는 흙을 매만지고 제철 채소를 돌보며, 대지의 생명력 속에서 복잡한 생각을 비워냅니다.
+                        3무농법(No 제초제·No 화학비료·No 농약)과 자연 멀칭의 살아있는 흙을 매만지고 제철 채소를 돌보며, 대지의 생명력 속에서 복잡한 생각을 비워냅니다.
                       </p>
                     </div>
                     <div className="pt-4 border-t border-[#F2EDE2] text-[11px] text-[#707D68]">
@@ -1241,39 +1257,68 @@ const App = () => {
                 </div>
               </div>
 
-              {/* 정기 프로그램 */}
-              <div className="p-8 rounded-2xl bg-white border border-[#E8E1D3] space-y-5 shadow-xs flex flex-col justify-between">
+              {/* 분기별 숲밭 치유명상 (현존명상센터 부여캠퍼스 연계) */}
+              <div className="p-8 rounded-2xl bg-white border-2 border-[#3D4F37]/25 space-y-5 shadow-xs flex flex-col justify-between">
                 <div className="space-y-4">
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBF2E6] text-[#3D5434] text-xs font-semibold">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBF2E6] text-[#2F4429] text-xs font-semibold">
                     <Calendar size={13} />
-                    <span>정기 힐링 스테이</span>
+                    <span>현존명상센터 부여캠퍼스 · 분기별 1회</span>
                   </div>
-                  <h3 className="font-serif text-2xl font-bold text-[#232B1E]">
-                    '사계절 정기 쉼 스테이' (1박 2일)
-                  </h3>
-                  <p className="text-xs text-[#5B6754] leading-relaxed font-light">
-                    계절의 변화에 맞춰 정기적으로 찾아와 내면의 안정을 되찾는 1박 2일 체류형 힐링 프로그램입니다.
+                  <div className="space-y-1">
+                    <h3 className="font-serif text-2xl font-bold text-[#232B1E] break-keep">
+                      숲밭 치유명상 — &lsquo;봄: 있는 그대로&rsquo;
+                    </h3>
+                    <p className="text-[11px] font-medium text-[#5A6E51]">
+                      연 4회 사계절 1박 2일 리트릿 · 소수정예 (8~10명 내외)
+                    </p>
+                  </div>
+                  <p className="text-xs text-[#5B6754] leading-relaxed font-light break-keep">
+                    서울 성북동 본원의 일상 속 사마타 명상이 부여의 사계절과 만납니다. 3무농법(No 제초제·No 화학비료·No 농약)과 퍼머컬처를 지향하는 숲밭을 침묵 속에 걷고, 원목을 다듬고, 텃밭의 제철 음식을 음미하며 마음의 작동을 멈춘 &lsquo;지금, 여기&rsquo;를 온몸으로 경험합니다.
                   </p>
 
-                  <div className="space-y-3 pt-2">
+                  {/* 사계절 분기별 테마 요약 */}
+                  <div className="grid grid-cols-2 gap-2 pt-1">
+                    <div className="p-2.5 rounded-xl bg-[#FAF8F4] border border-[#E8E1D3]">
+                      <div className="text-[11px] font-semibold text-[#3D4F37]">Q1 봄 (4월) · 깨어남</div>
+                      <div className="text-[11px] text-[#5B6754] mt-0.5">자연 멀칭 · 모종 · 허브정원</div>
+                    </div>
+                    <div className="p-2.5 rounded-xl bg-[#FAF8F4] border border-[#E8E1D3]">
+                      <div className="text-[11px] font-semibold text-[#3D4F37]">Q2 여름 (7월) · 비움</div>
+                      <div className="text-[11px] text-[#5B6754] mt-0.5">새벽 침묵보행 · 원목 손작업</div>
+                    </div>
+                    <div className="p-2.5 rounded-xl bg-[#FAF8F4] border border-[#E8E1D3]">
+                      <div className="text-[11px] font-semibold text-[#3D4F37]">Q3 가을 (10월) · 갈무리</div>
+                      <div className="text-[11px] text-[#5B6754] mt-0.5">토종밤 · 고구마 · 씨앗 채종</div>
+                    </div>
+                    <div className="p-2.5 rounded-xl bg-[#FAF8F4] border border-[#E8E1D3]">
+                      <div className="text-[11px] font-semibold text-[#3D4F37]">Q4 겨울 (12~1월) · 머무름</div>
+                      <div className="text-[11px] text-[#5B6754] mt-0.5">석빙고 · 벽난로 야생차 차담</div>
+                    </div>
+                  </div>
+
+                  <div className="space-y-2.5 pt-1">
                     <div className="flex items-start gap-3 text-xs text-[#4F5C4A] font-light">
                       <CheckCircle2 size={16} className="text-[#556B4E] shrink-0 mt-0.5" />
-                      <div><strong>주말 현존 리트릿</strong>: 디지털 디톡스와 침묵 명상으로 깊은 내면의 휴식</div>
+                      <div><strong>숲밭 걷기 · 원목 손작업</strong>: 감각의 닻에 머무는 침묵 보행과 목공 몰입</div>
                     </div>
                     <div className="flex items-start gap-3 text-xs text-[#4F5C4A] font-light">
                       <CheckCircle2 size={16} className="text-[#556B4E] shrink-0 mt-0.5" />
-                      <div><strong>사계절 흙과의 교감</strong>: 봄 파종, 여름 감자, 가을 밤 줍기, 겨울 장작 패기</div>
-                    </div>
-                    <div className="flex items-start gap-3 text-xs text-[#4F5C4A] font-light">
-                      <CheckCircle2 size={16} className="text-[#556B4E] shrink-0 mt-0.5" />
-                      <div><strong>체질별 자연치유 코칭</strong>: 아내 호스트의 동양의학 기반 1:1 라이프스타일 조언</div>
+                      <div><strong>체질별 자연치유 차담</strong>: 동양의학 기반 1:1 생활·식습관 돌아보기</div>
                     </div>
                   </div>
                 </div>
 
-                <div className="pt-4 border-t border-[#F2EDE2] text-xs text-[#707D68] flex justify-between items-center">
-                  <span>숙소: 독립 욕실·주방 갖춘 전용 게스트룸</span>
-                  <span className="font-medium text-[#3D4F37]">월간 정기 운영</span>
+                <div className="pt-4 border-t border-[#F2EDE2] flex flex-wrap gap-2 justify-between items-center text-xs text-[#707D68]">
+                  <span>분기별 1회 (연 4회) · 독립 게스트룸</span>
+                  <a
+                    href="https://truebeing-meditation.com/special-programs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-[#3D4F37] hover:underline"
+                  >
+                    <span>서울 본원 일상명상 안내</span>
+                    <ArrowUpRight size={13} />
+                  </a>
                 </div>
               </div>
             </div>
@@ -1608,9 +1653,9 @@ const App = () => {
               살아있는 흙을 돌보는 자연농의 원칙
             </h2>
             <div className="w-8 h-px bg-[#C8BCAB] mx-auto mt-6 mb-6"></div>
-            <p className="text-[#5E6B56] max-w-2xl mx-auto leading-relaxed text-sm md:text-base font-light">
-              큰 농기계 대신 손과 작은 도구로 흙을 돌봅니다.<br className="hidden sm:inline" />
-              땅을 해치지 않고 자연의 순환에 맞춰 기르는 네 가지 원칙을 지켜나갑니다.
+            <p className="text-[#5E6B56] max-w-2xl mx-auto leading-relaxed text-sm md:text-base font-light break-keep">
+              봄농원은 자연의 순환 원리를 본떠 땅과 사람, 생태계가 함께 지속가능하도록 가꾸는 <strong className="font-medium text-[#3D4F37]">퍼머컬처(Permaculture)</strong>를 지향합니다.<br className="hidden sm:inline" />
+              큰 농기계 대신 손과 작은 도구로, 땅을 해치지 않고 지켜가는 네 가지 원칙입니다.
             </p>
           </div>
 
@@ -1628,15 +1673,15 @@ const App = () => {
               </p>
             </div>
 
-            {/* 2. 무경운 */}
+            {/* 2. 3무농법 */}
             <div className="p-7 rounded-2xl bg-[#FCFBF7] border border-[#E8E1D3] space-y-4 hover:border-[#CAD2C3] transition-all">
               <div className="w-10 h-10 rounded-full bg-[#EAE4D5] flex items-center justify-center text-[#4B5E43]">
                 <Layers size={20} />
               </div>
-              <h3 className="font-serif text-lg font-bold text-[#273223]">무경운 (No-Till)</h3>
-              <p className="text-xs text-[#7A8772] uppercase tracking-wider font-medium">Structure Preserved</p>
+              <h3 className="font-serif text-lg font-bold text-[#273223]">3무(無) 농법</h3>
+              <p className="text-xs text-[#7A8772] uppercase tracking-wider font-medium">No Chemical</p>
               <p className="text-sm text-[#54604F] leading-relaxed font-light">
-                대지를 기계로 갈아엎지 않고 흙의 섬세한 층과 고유한 생태계를 그대로 지킵니다.
+                No 제초제 · No 화학비료 · No 농약. 화학 투입 없이 자연의 자생력을 존중하며 작물을 기릅니다.
               </p>
             </div>
 
